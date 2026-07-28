@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>View Customer</title>
+
+    <link
+        rel="stylesheet"
+        href="/static/css/admin.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <main class="main-content">
+
+
+        <div class="products-section">
+
+            <h1>
+                Customer Details
+            </h1>
+
+
+            <p>
+                <strong>Name:</strong>
+
+                {{ customer.name }}
+
+            </p>
+
+
+            <p>
+                <strong>Phone:</strong>
+
+                {{ customer.phone }}
+
+            </p>
+
+
+            <br>
+
+
+            <a
+                href="/customers/edit/{{ customer.id }}"
+            >
+
+                Edit Customer
+
+            </a>
+
+
+            <br>
+            <br>
+
+
+            <a
+                href="/dashboard#customers"
+            >
+
+                Back to Customers
+
+            </a>
+
+        </div>
+
+
+    </main>
+
+
+</body>
+
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>View Staff</title>
+
+    <link
+        rel="stylesheet"
+        href="/static/css/admin.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <main class="main-content">
+
+
+        <div class="products-section">
+
+
+            <h1>
+                Staff Details
+            </h1>
+
+
+            <p>
+
+                <strong>
+                    Name:
+                </strong>
+
+                {{ staff.name }}
+
+            </p>
+
+
+            <p>
+
+                <strong>
+                    Role:
+                </strong>
+
+                {{ staff.role }}
+
+            </p>
+
+
+            <br>
+
+
+            <a
+                href="/staff/edit/{{ staff.id }}"
+            >
+
+                Edit Staff
+
+            </a>
+
+
+            <br>
+            <br>
+
+
+            <a
+                href="/dashboard#staff"
+            >
+
+                Back to Staff
+
+            </a>
+
+
+        </div>
+
+
+    </main>
+
+
+</body>
+
+</html>

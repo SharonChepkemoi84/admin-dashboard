@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>View Product</title>
+
+    <link
+        rel="stylesheet"
+        href="/static/css/admin.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <main class="main-content">
+
+
+        <section class="products-section">
+
+
+            <h1>
+                Product Details
+            </h1>
+
+
+            <p>
+                <strong>
+                    Product Name:
+                </strong>
+
+                {{ product.name }}
+
+            </p>
+
+
+            <p>
+                <strong>
+                    Price:
+                </strong>
+
+                KSh {{ "{:,}".format(product.price) }}
+
+            </p>
+
+
+            <p>
+                <strong>
+                    Stock:
+                </strong>
+
+                {{ product.stock }}
+
+            </p>
+
+
+            <br>
+
+
+            <a href="/dashboard#products">
+
+                ← Back to Products
+
+            </a>
+
+
+        </section>
+
+
+    </main>
+
+
+</body>
+
+</html>
