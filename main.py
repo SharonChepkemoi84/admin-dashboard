@@ -30,7 +30,9 @@ def get_database_connection():
 
     return connection
 
-
+@app.get("/")
+async def home():
+    return RedirectResponse(url="/dashboard")
 # =========================
 # DASHBOARD
 # =========================
